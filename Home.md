@@ -16,7 +16,13 @@
 
 **Fonts**
 
+The icons used in this preset use icons from the Material icon font by alexxyz. Each icon is associated with an alphanumeric symbol and can be found by referencing the screenshots. For instance, the house icon is associated with `Material icons 3` font and the symbol "k".
+
+1. Download the fonts [from here](https://github.com/nicholaswilde/KLWP-SmartThings/tree/master/fonts) and install them in the Kustom fonts folder, `/Kustom/fonts`.
+
 **Wallpaper**
+
+1. Download the `KLWP_SmartThings.klwp` file [from here](https://github.com/nicholaswilde/KLWP-SmartThings/raw/master/wallpapers/KLWP_SmartThings.klwp) and install it in the Kustom wallpapers folder, `/Kustom/wallpapers`.
 
 ### Nova Launcher
 1. Install Nova Launcher from the Play Store
