@@ -7,7 +7,8 @@
 #### [Setup](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Setup)
 * [Nova Launcher](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Setup#nova-launcher)
 * [Modes](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Setup#modes)
-* [Modes](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Setup#routines)
-* [Modes](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Setup#things)
+  * [Lables](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Setup#labels)
+* [Routines](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Setup#routines)
+* [Things](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Setup#things)
 
 #### [Todo](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Todo)
