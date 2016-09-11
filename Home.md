@@ -48,6 +48,8 @@
 
 ## Setup
 ### Nova Launcher
+1. The Dock must be hidden in order for the KWLP icons to be clicked on the lower part of the screen. Follow [these instructions](http://androidwidgetcenter.com/android-tips/how-to-hide-dock-on-nova-launcher/) to hide the Nova Launcher Dock. 
+
 ### Modes
 ### Routines
 ### Things
