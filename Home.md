@@ -1,7 +1,7 @@
 Welcome to the KLWP-SmartThings wiki!
 
 ##Screenshots
-<img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230354.png" width="512">
+<img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230354.png" width="256">
 ##Requirements
   - Kustom Live Wallpaper
   - Tasker
