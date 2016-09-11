@@ -12,3 +12,5 @@ Welcome to the KLWP-SmartThings wiki!
 ##Installation
 
 ##Setup
+
+##Todo
