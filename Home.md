@@ -51,17 +51,3 @@ The icons used in this preset use icons from the Material icon font by alexxyz. 
 2. Download the `tasker.xml` file from [here](https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/wallpapers/tasker.xml).
 
 3. Load the `tasker.xml` file by following [these instructions](http://forum.xda-developers.com/u/tasker-tips-tricks/guide-backup-restore-import-export-t3277104).
-
-## Setup
-### Nova Launcher
-1. The Dock must be hidden in order for the KWLP icons to be clicked on the lower part of the screen. Follow [these instructions](http://androidwidgetcenter.com/android-tips/how-to-hide-dock-on-nova-launcher/) to hide the Nova Launcher Dock. 
-
-2. This preset uses a single screen and so make sure that the number of screens match by following [this video](https://www.youtube.com/watch?v=qDvhSUaVL4U&t=2m45s).
-
-### Modes
-### Routines
-### Things
-### Background
-The background image can be changed by setting the `image` in KLWP's globals. 
-
-## Todo
