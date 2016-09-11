@@ -18,17 +18,23 @@
 **Wallpaper**
 
 ### SharpTools
-1. Install [SharpTools](https://play.google.com/store/apps/details?id=com.boshdirect.stwidgets) from the Play Store
+1. Install SharpTools from the Play Store
+
+<a href="https://play.google.com/store/apps/details?id=com.boshdirect.stwidgets"><img src="https://play.google.com/intl/en_us/badges/images/apps/en-play-badge.png" width=185></a>
 
 2. Setup SharpTools by following [these instructions](http://sharptools.boshdirect.com/installation-instructions)
 
 ### SmartThings
-1. Install [SmartThings](https://play.google.com/store/apps/details?id=com.smartthings.android) from the Play Store
+1. Install SmartThings from the Play Store
+
+<a href="https://play.google.com/store/apps/details?id=com.smartthings.android"><img src="https://play.google.com/intl/en_us/badges/images/apps/en-play-badge.png" width=185></a>
 
 ### Tasker
 **Note: Backup your Tasker settings before proceeding!**
 
-1. Install [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm) from the Play Store
+1. Install Tasker from the Play Store
+
+<a href="https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm"><img src="https://play.google.com/intl/en_us/badges/images/apps/en-play-badge.png" width=185></a>
 
 2. Download the `tasker.xml` file from [here](https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/wallpapers/tasker.xml).
 
