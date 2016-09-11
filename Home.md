@@ -9,7 +9,8 @@
 
 ## Installation
 ### KLWP
-1. Install [KLWP](https://play.google.com/store/apps/details?id=org.kustom.wallpaper) from the Play Store
+1. Install KLWP from the Play Store
+<a href="https://play.google.com/store/apps/details?id=org.kustom.wallpaper"><img source="https://play.google.com/intl/en_us/badges/images/apps/en-play-badge.png"/></a>
 
 **Fonts**
 
