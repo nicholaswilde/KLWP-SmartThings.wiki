@@ -4,6 +4,7 @@
 2. This preset uses a single screen and so make sure that the number of screens match by following [this video](https://www.youtube.com/watch?v=qDvhSUaVL4U&t=2m45s).
 
 ## Modes
+<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230400.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230400.png" width="256"></a>
 ## Routines
 ## Things
 ## Background
