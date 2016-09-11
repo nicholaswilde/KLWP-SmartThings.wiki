@@ -4,3 +4,4 @@
     - [ ] Large Mode icon.
     - [ ] Thing button status change.
  - [ ] Add dimmer slider and encrementmental buttons.
+ - [ ] Lock KLWP components and globals that don't require changing.
