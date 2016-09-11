@@ -10,9 +10,13 @@
 ## Installation
 ### KLWP
 1. Install [KLWP](https://play.google.com/store/apps/details?id=org.kustom.wallpaper) from the Play Store
+#### Fonts
+#### Wallpaper
 
 ### SharpTools
 1. Install [SharpTools](https://play.google.com/store/apps/details?id=com.boshdirect.stwidgets) from the Play Store
+
+2. Setup SharpTools by following [these instructions](http://sharptools.boshdirect.com/installation-instructions)
 
 ### SmartThings
 1. Install [SmartThings](https://play.google.com/store/apps/details?id=com.smartthings.android) from the Play Store
