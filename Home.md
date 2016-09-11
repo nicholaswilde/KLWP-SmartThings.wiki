@@ -61,5 +61,7 @@ The icons used in this preset use icons from the Material icon font by alexxyz. 
 ### Modes
 ### Routines
 ### Things
+### Background
+The background image can be changed by setting the `image` in KLWP's globals. 
 
 ## Todo
