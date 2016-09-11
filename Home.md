@@ -9,6 +9,13 @@
 
 ## Installation
 ### Tasker
+**Note: Backup your Tasker settings before proceeding!**
+1. Install Tasker from the Play Store
+
+2. Download the `tasker.xml` file from here.
+
+3. Load the `tasker.xml` file
+
 ### KLWP
 ### SharpTools
 
