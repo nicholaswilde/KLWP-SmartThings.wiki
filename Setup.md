@@ -5,6 +5,18 @@
 
 ## Modes
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230400.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230400.png" width="256"></a>
+
+### Labels
+The Mode labels are automatically retrieved by Tasker using SharpTools and saved to the following KLWP variables:
+
+1. `mode1`
+
+2. `mode2`
+
+3. `mode3`
+
+4. `mode4`
+
 ## Routines
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230405.png">
 <img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230405.png" width="256"></a>
