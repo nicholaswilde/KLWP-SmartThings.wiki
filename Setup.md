@@ -74,6 +74,9 @@ The `Routine` commands are executed using a `Tasker Shortcut` in KLWP. The KLWP 
 ### Labels
 
 ### Icons
+#### Setting Thing Type
+
+#### Setting Type Icon
 
 ### Commands
 The `Routine` commands are executed using a `Tasker Shortcut` in KLWP. The KLWP Routine Komponents are tied to the Tasker Tasks, `-ST- RunRoutine#`.
