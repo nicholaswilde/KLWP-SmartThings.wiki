@@ -84,7 +84,7 @@ The `Routine` commands are executed using a `Tasker Shortcut` in KLWP. The KLWP 
 
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Thing%20Get%20Attribute.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Thing%20Get%20Attribute.png" width="256"></a>
 
-<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/-ST-%20RunRoutine.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/-ST-%20RunRoutine.png" width="256"></a>
+<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/-ST-%20SetThing1.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/-ST-%20SetThing1.png" width="256"></a>
 
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Set%20Thing.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Set%20Thing.png" width="256"></a>
 
