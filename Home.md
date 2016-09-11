@@ -3,21 +3,24 @@
 <img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230405.png" width="256"></a><a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230411.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230411.png" width="256"></a>
 ## Requirements
   - [Kustom Live Wallpaper Maker (KLWP)](https://play.google.com/store/apps/details?id=org.kustom.wallpaper)
-  - [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm)
   - [SharpTools](https://play.google.com/store/apps/details?id=com.boshdirect.stwidgets)
   - [SmartThings](https://play.google.com/store/apps/details?id=com.smartthings.android)
+  - [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm)
 
 ## Installation
 ### KLWP
-1. Install KLWP from the Play Store
+1. Install [KLWP](https://play.google.com/store/apps/details?id=org.kustom.wallpaper) from the Play Store
 
 ### SharpTools
-1. Install SharpTools from the Play Store
+1. Install [SharpTools](https://play.google.com/store/apps/details?id=com.boshdirect.stwidgets) from the Play Store
+
+### SmartThings
+1. Install [SmartThings](https://play.google.com/store/apps/details?id=com.smartthings.android) from the Play Store
 
 ### Tasker
 **Note: Backup your Tasker settings before proceeding!**
 
-1. Install Tasker from the Play Store
+1. Install [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm) from the Play Store
 
 2. Download the `tasker.xml` file from [here](https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/wallpapers/tasker.xml).
 
