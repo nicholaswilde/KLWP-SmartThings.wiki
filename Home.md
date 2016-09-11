@@ -3,6 +3,7 @@
 <img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230405.png" width="256"></a><a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230411.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230411.png" width="256"></a>
 ## Requirements
   - [Kustom Live Wallpaper Maker (KLWP)](https://play.google.com/store/apps/details?id=org.kustom.wallpaper)
+  - [Nova Launcher](https://play.google.com/store/apps/details?id=com.teslacoilsw.launcher)
   - [SharpTools](https://play.google.com/store/apps/details?id=com.boshdirect.stwidgets)
   - [SmartThings](https://play.google.com/store/apps/details?id=com.smartthings.android)
   - [Tasker](https://play.google.com/store/apps/details?id=net.dinglisch.android.taskerm)
@@ -16,6 +17,11 @@
 **Fonts**
 
 **Wallpaper**
+
+### Nova Launcher
+1. Install Nova Launcher from the Play Store
+
+<a href="https://play.google.com/store/apps/details?id=com.teslacoilsw.launcher"><img src="https://play.google.com/intl/en_us/badges/images/apps/en-play-badge.png" width=185></a>
 
 ### SharpTools
 1. Install SharpTools from the Play Store
@@ -41,6 +47,7 @@
 3. Load the `tasker.xml` file by following [these instructions](http://forum.xda-developers.com/u/tasker-tips-tricks/guide-backup-restore-import-export-t3277104).
 
 ## Setup
+### Nova Launcher
 ### Modes
 ### Routines
 ### Things
