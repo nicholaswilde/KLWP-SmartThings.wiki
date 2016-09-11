@@ -1,1 +1,2 @@
- - [ ] Move Routine labels from KLWP globals to Tasker
+ - [ ] Move Routine labels from KLWP globals to Tasker.
+ - [ ] Add other Thing types besides lights and contacts.
