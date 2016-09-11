@@ -2,5 +2,5 @@
  - [ ] Add other Thing types besides lights and contacts.
  - [ ] Add more animations:
     - [ ] Large Mode icon.
-    - [ ] Thing button mode change.
+    - [ ] Thing button status change.
  - [ ] Add dimmer slider and encrementmental buttons.
