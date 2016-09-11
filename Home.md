@@ -3,10 +3,10 @@ Welcome to the KLWP-SmartThings wiki!
 ##Screenshots
 [https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230354.png]
 ##Requirements
-  -Kustom Live Wallpaper
-  -Tasker
-  -SharpTools
-  -SmartThings
+  - Kustom Live Wallpaper
+  - Tasker
+  - SharpTools
+  - SmartThings
 
 ##Installation
 
