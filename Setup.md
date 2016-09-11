@@ -76,6 +76,13 @@ The `Routine` commands are executed using a `Tasker Shortcut` in KLWP. The KLWP 
 ### Icons
 
 ### Commands
+The `Routine` commands are executed using a `Tasker Shortcut` in KLWP. The KLWP Routine Komponents are tied to the Tasker Tasks, `-ST- RunRoutine#`.
+
+<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Things.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Things.png" width="256"></a>
+
+<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/-ST-%20RunRoutine.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/-ST-%20RunRoutine.png" width="256"></a>
+
+<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Set%20Thing.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Set%20Thing.png" width="256"></a>
 
 ## Background
 The background image can be changed by setting the `image` in KLWP's globals. 
