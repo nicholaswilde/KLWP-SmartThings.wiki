@@ -6,6 +6,8 @@
 ## Modes
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230400.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230400.png" width="256"></a>
 ## Routines
+<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230405.png">
+<img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230405.png" width="256"></a>
 ## Things
 ## Background
 The background image can be changed by setting the `image` in KLWP's globals. 
