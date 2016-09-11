@@ -17,6 +17,8 @@ The Mode labels are automatically retrieved by Tasker using SharpTools and saved
 
 4. `mode4`
 
+The labels can be retrieved in KLWP by using the broadcast formula, `$br(tasker, mode1)$`
+
 ### Icons
 The icons can be changed by setting the mode icon and font variables in KLWP globals.
 
@@ -37,6 +39,16 @@ The icons can be changed by setting the mode icon and font variables in KLWP glo
 8. `Md4Fnt`
 
 ### Commands
+
+The Mode commands are executed using a `Tasker Shortcut` in KLWP. The KLWP Mode Komponents are tied to the Tasker Tasks, `-ST- SetMode#`.
+
+<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Modes.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Modes.png" width="256"></a>
+
+To set which Mode is triggered, go into
+
+<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/-ST-%20SetMode.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/-ST-%20SetMode.png" width="256"></a>
+
+<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/-ST-%20SetMode.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/-ST-%20SetMode.png" width="256"></a>
 
 ## Routines
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230405.png">
