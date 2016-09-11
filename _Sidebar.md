@@ -6,6 +6,6 @@
 
 #### [Installation](https://github.com/nicholaswilde/KLWP-SmartThings/wiki#installation)
 
-#### [Setup](https://github.com/nicholaswilde/KLWP-SmartThings/wiki#setup)
+#### [Setup](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Setup)
 
-#### [Todo](https://github.com/nicholaswilde/KLWP-SmartThings/wiki#todo)
+#### [Todo](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Todo)
