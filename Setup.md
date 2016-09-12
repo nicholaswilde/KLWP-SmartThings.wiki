@@ -4,6 +4,8 @@
 2. This preset uses a single screen and so make sure that the number of screens match by following [this video](https://www.youtube.com/watch?v=qDvhSUaVL4U&t=2m45s).
 
 ## Modes
+The KLWP SmartThings Preset can change Modes.
+
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230400.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230400.png" width="256"></a>
 
 ### Labels
@@ -48,6 +50,8 @@ Set the `Mode` to change to. This needs to be done for all four Mode Tasker Task
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Set%20Mode.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Set%20Mode.png" width="256"></a>
 
 ## Routines
+The KLWP SmartThings Preset can execute SmartThings routines.
+
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230405.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230405.png" width="256"></a>
 
 ### Labels
@@ -89,6 +93,8 @@ Set the `Routine` to execute. This needs to be done for all four `Routine` Taske
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/-ST-%20SetRoutine.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/-ST-%20SetRoutine.png" width="256"></a>
 
 ## Things
+The KLWP SmartThings Preset can execute SmartThings things.
+
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230411.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230411.png" width="256"></a>
 
 ### Labels
