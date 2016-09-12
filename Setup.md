@@ -30,19 +30,25 @@ The Mode icons can be changed by setting the mode icon and font variables in KLW
 
 ### Commands
 
-The Mode commands are executed using a `Tasker Shortcut` in KLWP. The KLWP Mode Komponents are tied to the Tasker Tasks, `-ST- SetMode#`.
+The Mode commands are executed using a Tasker Shortcut in KLWP. The KLWP Mode Komponents are tied to the following Tasker Tasks:
+
+1. `-ST- SetMode1`
+2. `-ST- SetMode2`
+3. `-ST- SetMode3`
+4. `-ST- SetMode4`
 
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Modes.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Modes.png" width="256"></a>
 
-To set which Mode is triggered, go into
+The `Mode` commands need to be manually assigned to Mode1, Mode2, Mode3, and Mode4. To do so, go into the `-ST- SetMode#` Tasker Task and edit the `A Thing` task.
 
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/-ST-%20SetMode.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/-ST-%20SetMode.png" width="256"></a>
+
+Set the `Mode` to change to. This needs to be done for all four Mode Tasker Tasks.
 
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Set%20Mode.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Set%20Mode.png" width="256"></a>
 
 ## Routines
-<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230405.png">
-<img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230405.png" width="256"></a>
+<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230405.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230405.png" width="256"></a>
 
 ### Labels
 Currently, it is not possible for SharpTools to return a list of Routines from SmartThings and so the list must be generated manually. The Routine labels are set using global variables instead of in Tasker Tasks and are as follows:
