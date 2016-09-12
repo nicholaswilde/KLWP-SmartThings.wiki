@@ -86,9 +86,24 @@ The Things labels are automatically retrieved and set by the Tasker Task, `-ST- 
 
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Things.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Things.png" width="256"></a>
 
+The Things need to be manually assigned to Thing1, Thing2, Thing3, and Thing4. To do so, go into the `-ST- GetThings` Tasker Task and edit the `Thing: Get Attribute` task.
+
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/-ST-%20GetThings.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/-ST-%20GetThings.png" width="256"></a>
 
+Set the `Thing` and the `Attribute`. This needs to be done for all four `Things`.
+
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Thing%20Get%20Attribute.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Thing%20Get%20Attribute.png" width="256"></a>
+
+The `Thing` name and attribute value/state is then exported to the following KLWP variables:
+
+1. `Tg1Txt`
+2. `Tg2Txt`
+3. `Tg3Txt`
+4. `Tg4Txt`
+5. `Tg1Val`
+6. `Tg2Val`
+7. `Tg3Val`
+8. `Tg4Val`
 
 ### Icons
 #### Setting Thing Type
