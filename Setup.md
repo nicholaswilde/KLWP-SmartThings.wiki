@@ -21,17 +21,11 @@ The icons can be changed by setting the mode icon and font variables in KLWP glo
 
 1. `Md1Icn`
 2. `Md2Icn`
-
 3. `Md3Icn`
-
 4. `Md4Icn`
-
 5. `Md1Fnt`
-
 6. `Md2Fnt`
-
 7. `Md3Fnt`
-
 8. `Md4Fnt`
 
 ### Commands
