@@ -18,6 +18,7 @@
   * [Labels](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Setup#labels-2)
   * [Icons](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Setup#icons-2)
   * [Commands](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Setup#commands-2)
+* [Background](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Setup#background)
 
 #### [Tasker Tasks](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Tasker-Tasks)
 
