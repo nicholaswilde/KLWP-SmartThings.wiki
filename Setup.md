@@ -17,7 +17,7 @@ The Mode labels are automatically retrieved by Tasker using SharpTools and saved
 The labels can be retrieved in KLWP by using the broadcast formula, `$br(tasker, mode1)$`
 
 ### Icons
-The icons can be changed by setting the mode icon and font variables in KLWP globals.
+The Mode icons can be changed by setting the mode icon and font variables in KLWP globals.
 
 1. `Md1Icn`
 2. `Md2Icn`
@@ -45,12 +45,32 @@ To set which Mode is triggered, go into
 <img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230405.png" width="256"></a>
 
 ### Labels
+Currently, it is not possible for SharpTools to return a list of Routines from SmartThings and so the list must be generated manually. The Routine labels are set using global variables instead of in Tasker Tasks and are as follows:
+
+1. `Rn1Txt`
+2. `Rn2Txt`
+3. `Rn3Txt`
+4. `Rn4Txt`
 
 ### Icons
+The Routine icons can be changed by setting the mode icon and font variables in KLWP globals.
+
+1. `Rn1Icn`
+2. `Rn2Icn`
+3. `Rn3Icn`
+4. `Rn4Icn`
+5. `Rn1Fnt`
+6. `Rn2Fnt`
+7. `Rn3Fnt`
+8. `Rn4Fnt`
 
 ### Commands
+The `Routine` commands are executed using a `Tasker Shortcut` in KLWP. The KLWP Routine Komponents are tied to the following Tasker Tasks:
 
-The `Routine` commands are executed using a `Tasker Shortcut` in KLWP. The KLWP Routine Komponents are tied to the Tasker Tasks, `-ST- RunRoutine#`.
+1. `-ST- RunRoutine1`
+2. `-ST- RunRoutine2`
+3. `-ST- RunRoutine3`
+4. `-ST- RunRoutine4`
 
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Routines.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Routines.png" width="256"></a>
 
@@ -66,7 +86,7 @@ The `Routine` commands are executed using a `Tasker Shortcut` in KLWP. The KLWP 
 ### Icons
 #### Setting Thing Type
 
-Currently, there are two types of Things that you can set; Light and Contact. Change the KLWP global variables, `Tg#Typ`, to match your thing type. More types will be added in the future. 
+Currently, there are two types of Things that you can set; Light and Contact. Change the KLWP global lists, `Tg#Typ`, to match your Thing type. More types will be added in the future.
 
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Thing%20Type.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Thing%20Type.png" width="256"></a>
 
