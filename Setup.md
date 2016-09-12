@@ -105,6 +105,8 @@ The `Thing` name and attribute value/state is then exported to the following KLW
 7. `Tg3Val`
 8. `Tg4Val`
 
+The labels and the attribute values/states can be retrieved in KWLP by using the broadcast formula, $br(tasker, Tg1Txt)$
+
 ### Icons
 #### Setting Thing Type
 Currently, there are two types of Things that you can set; Light and Contact. Change the KLWP global lists, `Tg#Typ`, to match your Thing type. More types will be added in the future.
