@@ -10,11 +10,8 @@
 The Mode labels are automatically retrieved by Tasker using SharpTools and saved to the following KLWP variables:
 
 1. `mode1`
-
 2. `mode2`
-
 3. `mode3`
-
 4. `mode4`
 
 The labels can be retrieved in KLWP by using the broadcast formula, `$br(tasker, mode1)$`
