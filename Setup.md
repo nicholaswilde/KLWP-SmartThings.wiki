@@ -80,7 +80,11 @@ The `Routine` commands are executed using a `Tasker Shortcut` in KLWP. The KLWP 
 
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Routines.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Routines.png" width="256"></a>
 
+The Routine commands need to be manually assigned to Routine1, Routine2, Routine3, and Routine4. To do so, go into the `-ST- RunRoutine#` Tasker Task and edit the `A Routine` task.
+
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/-ST-%20RunRoutine.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/-ST-%20RunRoutine.png" width="256"></a>
+
+Set the `Routine` to execute. This needs to be done for all four `Routine` Tasker Tasks.
 
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/-ST-%20SetRoutine.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/-ST-%20SetRoutine.png" width="256"></a>
 
