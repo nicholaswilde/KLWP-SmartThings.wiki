@@ -23,7 +23,6 @@ The labels can be retrieved in KLWP by using the broadcast formula, `$br(tasker,
 The icons can be changed by setting the mode icon and font variables in KLWP globals.
 
 1. `Md1Icn`
-
 2. `Md2Icn`
 
 3. `Md3Icn`
