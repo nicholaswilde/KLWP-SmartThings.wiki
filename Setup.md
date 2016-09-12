@@ -76,9 +76,29 @@ The `Routine` commands are executed using a `Tasker Shortcut` in KLWP. The KLWP 
 ### Icons
 #### Setting Thing Type
 
+Currently, there are two types of Things that you can set; Light and Contact. Change the KLWP global variables, `Tg#Typ`, to match your thing type. More types will be added in the future. 
+
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Thing%20Type.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Thing%20Type.png" width="256"></a>
 
 #### Setting Type Icon
+
+Each Thing type state icons can be changed by changing the following KLWP global variables:
+
+1. `LtIcnOn`
+
+2. `LtIcnOff`
+
+3. `LtFntOn`
+
+4. `LtFntOff`
+
+5. `CtIcnOpn`
+
+6. `CtIcnCls`
+
+7. `CtFntOpn`
+
+8. `CtFntCls`
 
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Type%20Icon.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Type%20Icon.png" width="256"></a>
 
