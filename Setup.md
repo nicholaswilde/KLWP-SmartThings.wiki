@@ -128,9 +128,20 @@ Each Thing type state icons can be changed by changing the following KLWP global
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Type%20Icon.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Type%20Icon.png" width="256"></a>
 
 ### Commands
-The `Routine` commands are executed using a `Tasker Shortcut` in KLWP. The KLWP Routine Komponents are tied to the Tasker Tasks, `-ST- RunRoutine#`.
+The `Thing` commands are executed using a `Tasker Shortcut` in KLWP. The KLWP Thing Komponents are tied to the following Tasker Tasks:
+
+1. `-ST- SetThing1`
+2. `-ST- SetThing2`
+3. `-ST- SetThing3`
+4. `-ST- SetThing4`
+
+<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Things.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Things.png" width="256"></a>
+
+The Thing commands need to be manually assigned to Thing1, Thing2, Thing3, and Thing4. To do so, go into the `-ST- SetThing#` Tasker Task and edit the `A Thing` task.
 
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/-ST-%20SetThing1.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/-ST-%20SetThing1.png" width="256"></a>
+
+Set the `Device Type`, `Device`, and `Command to send`. This needs to be done for all four `Things` Tasker Tasks.
 
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Set%20Thing.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Set%20Thing.png" width="256"></a>
 
