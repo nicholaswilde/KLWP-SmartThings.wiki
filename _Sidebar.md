@@ -35,3 +35,5 @@
   * [Other](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Variables#other)
 
 #### [Todo](https://github.com/nicholaswilde/KLWP-SmartThings/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
+
+#### [Troubleshooting](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Troubleshooting)
