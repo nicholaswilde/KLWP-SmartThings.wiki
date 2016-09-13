@@ -65,7 +65,7 @@ Variable|Type|Description
 `CtFntOpn`|font|Contact open font
 `CtFntCls`|font|Contact closed icon
 
-### Things Types
+### Thing Types
 Variable|Type|Description
 --------|----|-----------
 Tg1Typ|text|Thing1 type
