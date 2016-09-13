@@ -19,7 +19,7 @@ Variable|Type|Description
 `Tg3Val`|text|Thing3 value/state
 `Tg4Val`|text|Thing4 value/state
 
-The labels and the attribute values/states can be retrieved in KWLP by using the broadcast formula, $br(tasker, [variable])$
+The labels and the attribute values/states can be retrieved in KWLP by using the broadcast formula, `$br(tasker, [variable])$`
 ## KLWP Global Variables
 ### Mode Icons
 Variable|Type|Description
