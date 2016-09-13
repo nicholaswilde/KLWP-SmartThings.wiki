@@ -1,6 +1,6 @@
 ## Tasker Variables
-Variable|Description
 ### Mode Labels
+Variable|Description
 --------|-----------
 `mode1`|Mode1 label
 `mode2`|Mode2 label
