@@ -1,8 +1,0 @@
- - [ ] Move Routine labels from KLWP globals to Tasker.
- - [ ] Add other Thing types besides lights and contacts.
- - [ ] Add more animations:
-    - [ ] Large Mode icon.
-    - [ ] Thing button status change.
- - [ ] Add dimmer slider and encrementmental buttons.
- - [ ] Lock KLWP components and globals that don't require changing.
- - [ ] Add version number to wallpaper file name.
