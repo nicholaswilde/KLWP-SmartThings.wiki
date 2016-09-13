@@ -63,3 +63,15 @@ Variable|Description
 `CtIcnCls`|Contact closed icon
 `CtFntOpn`|Contact open font
 `CtFntCls`|Contact closed icon
+
+### Other
+Variable|Description
+--------|-----------
+image|Background image
+Main|Main font
+Color1|Background image dependent, muted
+Color2|Background image dependent, dark muted
+Color3|Background image dependent, light muted
+Color4|Light grey
+Color5|Dark grey
+a|Menu status. Used to determine which animations to perform and which menu items to show.
