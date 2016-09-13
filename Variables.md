@@ -10,76 +10,77 @@ Variable|Type|Description
 ### Thing Labels & Values/States
 Variable|Type|Description
 --------|----|-----------
-`Tg1Txt`|Thing1 label
-`Tg2Txt`|Thing2 label
-`Tg3Txt`|Thing3 label
-`Tg4Txt`|Thing4 label
-`Tg1Val`|Thing1 value/state
-`Tg2Val`|Thing2 value/state
-`Tg3Val`|Thing3 value/state
-`Tg4Val`|Thing4 value/state
+`Tg1Txt`|text|Thing1 label
+`Tg2Txt`|text|Thing2 label
+`Tg3Txt`|text|Thing3 label
+`Tg4Txt`|text|Thing4 label
+`Tg1Val`|text|Thing1 value/state
+`Tg2Val`|text|Thing2 value/state
+`Tg3Val`|text|Thing3 value/state
+`Tg4Val`|text|Thing4 value/state
 
+The labels and the attribute values/states can be retrieved in KWLP by using the broadcast formula, $br(tasker, [variable])$
 ## KLWP Global Variables
 ### Mode Icons
 Variable|Type|Description
 --------|----|-----------
-`Md1Icn`|Mode1 icon
-`Md2Icn`|Mode2 icon
-`Md3Icn`|Mode3 icon
-`Md4Icn`|Mode4 icon
-`Md1Fnt`|Mode1 font
-`Md2Fnt`|Mode2 font
-`Md3Fnt`|Mode3 font
-`Md4Fnt`|Mode4 font
+`Md1Icn`|text|Mode1 icon
+`Md2Icn`|text|Mode2 icon
+`Md3Icn`|text|Mode3 icon
+`Md4Icn`|text|Mode4 icon
+`Md1Fnt`|font|Mode1 font
+`Md2Fnt`|font|Mode2 font
+`Md3Fnt`|font|Mode3 font
+`Md4Fnt`|font|Mode4 font
 
 ### Routine Labels
 Variable|Type|Description
 --------|----|-----------
-`Rn1Txt`|Routine1 label
-`Rn2Txt`|Routine2 label
-`Rn3Txt`|Routine3 label
-`Rn4Txt`|Routine4 label
+`Rn1Txt`|text|Routine1 label
+`Rn2Txt`|text|Routine2 label
+`Rn3Txt`|text|Routine3 label
+`Rn4Txt`|text|Routine4 label
 
 ### Routine Icons
 Variable|Type|Description
 --------|----|-----------
-`Rn1Icn`|Routine1 icon
-`Rn2Icn`|Routine2 icon
-`Rn3Icn`|Routine3 icon
-`Rn4Icn`|Routine4 icon
-`Rn1Fnt`|Routine1 font
-`Rn2Fnt`|Routine2 font
-`Rn3Fnt`|Routine3 font
-`Rn4Fnt`|Routine4 font
+`Rn1Icn`|text|Routine1 icon
+`Rn2Icn`|text|Routine2 icon
+`Rn3Icn`|text|Routine3 icon
+`Rn4Icn`|text|Routine4 icon
+`Rn1Fnt`|font|Routine1 font
+`Rn2Fnt`|font|Routine2 font
+`Rn3Fnt`|font|Routine3 font
+`Rn4Fnt`|font|Routine4 font
 
 ### Thing Icons
 Variable|Type|Description
 --------|----|-----------
-`LtIcnOn`|Light icon on
-`LtIcnOff`|Light icon off
-`LtFntOn`|Light font on
-`LtFntOff`|Light font off
+`LtIcnOn`|text|Light icon on
+`LtIcnOff`|text|Light icon off
+`LtFntOn`|font|Light font on
+`LtFntOff`|font|Light font off
 `CtIcnOpn`|Contact open icon
 `CtIcnCls`|Contact closed icon
-`CtFntOpn`|Contact open font
-`CtFntCls`|Contact closed icon
+`CtFntOpn`|font|Contact open font
+`CtFntCls`|font|Contact closed icon
 
 ### Things Types
 Variable|Type|Description
 --------|----|-----------
-Tg1Typ|Thing1 type
-Tg2Typ|Thing2 type
-Tg3Typ|Thing3 type
-Tg4Typ|Thing4 type
+Tg1Typ|text|Thing1 type
+Tg2Typ|text|Thing2 type
+Tg3Typ|text|Thing3 type
+Tg4Typ|text|Thing4 type
 
 ### Other
 Variable|Type|Description
 --------|----|-----------
-image|Background image
-Main|Main font
-Color1|Background image dependent, muted
-Color2|Background image dependent, dark muted
-Color3|Background image dependent, light muted
-Color4|Light grey
-Color5|Dark grey
-a|Menu status. Used to determine which animations to perform and which menu items to show.
+image|image|Background image
+Main|font|Main font
+Color1|color|Background image dependent, muted
+Color2|color|Background image dependent, dark muted
+Color3|color|Background image dependent, light muted
+Color4|color|Light grey
+Color5|color|Dark grey
+a|text|Menu status. Used to determine which animations to perform and which menu items to show.
