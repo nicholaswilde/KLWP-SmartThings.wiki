@@ -34,4 +34,4 @@
   * [Thing Types](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Variables#thing-types)
   * [Other](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Variables#other)
 
-#### [Todo](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Todo)
+#### [Todo](https://github.com/nicholaswilde/KLWP-SmartThings/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
