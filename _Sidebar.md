@@ -23,5 +23,15 @@
 #### [Tasker Tasks](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Tasker-Tasks)
 
 ####[Variables](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Variables)
+* [Tasker Variables](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Variables#tasker-variables)
+  * [Mode Labels](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Variables#mode-labels)
+  * [Thing Labels & Values/States](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Variables#thing-labels--valuesstates)
+* [KLWP Global Variables](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Variables#klwp-global-variables)
+  * [Mode Icons](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Variables#mode-icons)
+  * [Routine Labels](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Variables#routine-labels)
+  * [Routine Icons](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Variables#routine-icons)
+  * [Thing Icons](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Variables#thing-icons)
+  * [Thing Types](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Variables#thing-types)
+  * [Other](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Variables#other)
 
 #### [Todo](https://github.com/nicholaswilde/KLWP-SmartThings/wiki/Todo)
