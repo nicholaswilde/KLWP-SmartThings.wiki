@@ -3,3 +3,6 @@ The Thing type needs to be set in KLWP's global variables, such as `Tg1Typ`.
 
 #### Nothing happens when the Mode, Routine, Or Thing button is pressed.
 The commands need to be set in Tasker for either the Mode, Routine, or Thing. Example tasks are `-ST- SetMode1`, `-ST- RunRoutine1`, and `-ST- SetThing1`
+
+#### Thing buttons don't update all of the time.
+See [issue #7](https://github.com/nicholaswilde/KLWP-SmartThings/issues/7).
