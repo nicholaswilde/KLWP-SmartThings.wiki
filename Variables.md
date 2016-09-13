@@ -60,8 +60,8 @@ Variable|Type|Description
 `LtIcnOff`|text|Light icon off
 `LtFntOn`|font|Light font on
 `LtFntOff`|font|Light font off
-`CtIcnOpn`|Contact open icon
-`CtIcnCls`|Contact closed icon
+`CtIcnOpn`|text|Contact open icon
+`CtIcnCls`|text|Contact closed icon
 `CtFntOpn`|font|Contact open font
 `CtFntCls`|font|Contact closed icon
 
