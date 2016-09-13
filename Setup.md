@@ -121,7 +121,7 @@ The `Thing` name and attribute value/state is then exported to the following KLW
 7. `Tg3Val`
 8. `Tg4Val`
 
-The labels and the attribute values/states can be retrieved in KWLP by using the broadcast formula, $br(tasker, Tg1Txt)$
+The labels and the attribute values/states can be retrieved in KWLP by using the broadcast formula, `$br(tasker, Tg1Txt)$`
 
 ### Icons
 #### Setting Thing Type
