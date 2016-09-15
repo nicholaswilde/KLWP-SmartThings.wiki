@@ -67,7 +67,7 @@ Replace the `To` field with the name of the Routine and repeat for the remaining
 
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Routine%20Label%202.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Routine%20Label%202.png" width="256"></a>
 
-The following variables are retrieved by KLWP from Tasker using the formula $br(tasker, Rn1Txt)$`:
+The following variables are retrieved by KLWP from Tasker using the formula `$br(tasker, Rn1Txt)$`:
 
 1. `Rn1Txt`
 2. `Rn2Txt`
