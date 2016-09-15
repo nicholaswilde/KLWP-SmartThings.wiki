@@ -55,7 +55,19 @@ The KLWP SmartThings Preset can execute SmartThings routines.
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230405.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230405.png" width="256"></a>
 
 ### Labels
-Currently, it is not possible for SharpTools to return a list of Routines from SmartThings and so the list must be generated manually. The Routine labels are set using global variables instead of in Tasker Tasks and are as follows:
+Currently, it is not possible for SharpTools to return a list of Routines from SmartThings and so the list must be generated manually. The Routine labels are set inside of the Tasker Task, `-ST- SetRoutines`.
+
+<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Routines.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Routines.png" width="256"></a>
+
+The Routine labels need to be manually entered into the sub task `Variable Set`.
+
+<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Routine%20Label%201.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Routine%20Label%201.png" width="256"></a>
+
+Replace the `To` field with the name of the Routine and repeat for the remaining Routines.
+
+<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Routine%20Label%202.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Routine%20Label%202.png" width="256"></a>
+
+The following variables are retrieved by KLWP from Tasker using the formula $br(tasker, Rn1Txt)$`:
 
 1. `Rn1Txt`
 2. `Rn2Txt`
