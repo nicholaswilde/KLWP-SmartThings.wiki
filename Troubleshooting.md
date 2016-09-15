@@ -6,3 +6,5 @@ The commands need to be set in Tasker for either the Mode, Routine, or Thing. Ex
 
 #### Thing buttons don't update all of the time.
 See [issue #7](https://github.com/nicholaswilde/KLWP-SmartThings/issues/7).
+
+#### Please see the [KLWP FAQ](https://kustom.uservoice.com/knowledgebase/articles/360627-klwp-faq) for further reading.
