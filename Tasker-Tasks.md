@@ -10,6 +10,7 @@ Task|Description
 ## Routines Page
 Task|Description
 ----|-----------
+`-ST- SetRoutines`|Set all Routine labels
 `-ST- RunRoutine1`|Execute Routine1
 `-ST- RunRoutine2`|Execute Routine2
 `-ST- RunRoutine3`|Execute Routine3
