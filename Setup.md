@@ -11,10 +11,10 @@ The KLWP SmartThings Preset can change Modes.
 ### Labels
 The Mode labels are automatically retrieved by Tasker using SharpTools and saved to the following KLWP variables:
 
-1. `mode1`
-2. `mode2`
-3. `mode3`
-4. `mode4`
+1. `Md1Txt`
+2. `Md2Txt`
+3. `Md3Txt`
+4. `Md4Txt`
 
 The labels can be retrieved in KLWP by using the broadcast formula, `$br(tasker, mode1)$`
 
