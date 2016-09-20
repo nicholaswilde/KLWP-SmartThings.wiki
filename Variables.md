@@ -2,10 +2,10 @@
 ### Mode Labels
 Variable|Type|Description
 --------|----|-----------
-`mode1`|text|Mode1 label
-`mode2`|text|Mode2 label
-`mode3`|text|Mode3 label
-`mode4`|text|Mode4 label
+`Md1Txt`|text|Mode1 label
+`Md2Txt`|text|Mode2 label
+`Md3Txt`|text|Mode3 label
+`Md4Txt`|text|Mode4 label
 
 ### Thing Labels & Values/States
 Variable|Type|Description
