@@ -52,7 +52,7 @@ Set the `Mode` to change to. This needs to be done for all four Mode Tasker Task
 ## Routines
 The KLWP SmartThings Preset can execute SmartThings routines.
 
-<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230405.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230405.png" width="256"></a>
+<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Routine.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Routine.png" width="256"></a>
 
 ### Labels
 Currently, it is not possible for SharpTools to return a list of Routines from SmartThings and so the list must be generated manually. The Routine labels are set inside of the Tasker Task, `-ST- SetRoutines`.
