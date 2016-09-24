@@ -16,7 +16,11 @@
 
 **Fonts**
 
-The icons used in this preset use icons from the Material icon font by alexxyz. Each icon is associated with an alphanumeric symbol and can be found by referencing the screenshots. For instance, the house icon is associated with `Material icons 3` font and the symbol "k".
+The icons used in this preset use icons from the [official Google icon font](https://design.google.com/icons/). Each icon is associated with a [ligature](http://alistapart.com/article/the-era-of-symbol-fonts). For example, the `account circle` icon uses the ligature `account_circle`. `account_circle` can then be entered into the KLWP global icon.
+
+1. Download the TTF font file from [Google's repository](https://github.com/google/material-design-icons/tree/master/iconfont) and install it in the Kustom fonts folder, `/Kustom/fonts`.
+
+Alternative Material icon font by alexxyz
 
 1. Download the fonts [from here](https://github.com/nicholaswilde/KLWP-SmartThings/tree/master/fonts) and install them in the Kustom fonts folder, `/Kustom/fonts`.
 
