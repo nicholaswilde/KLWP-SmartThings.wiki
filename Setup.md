@@ -112,7 +112,7 @@ The KLWP SmartThings Preset can execute SmartThings things.
 ### Labels
 The Things labels are automatically retrieved and set by the Tasker Task, `-ST- GetThings`. 
 
-<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Things.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Things.png" width="256"></a>
+<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Tasker%20Things.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Tasker%20Things.png" width="256"></a>
 
 The Things need to be manually assigned to Thing1, Thing2, Thing3, and Thing4. To do so, go into the `-ST- GetThings` Tasker Task and edit the `Thing: Get Attribute` task.
 
