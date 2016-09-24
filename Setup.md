@@ -175,6 +175,7 @@ The two switch types are as follows:
 2. Outlet
 
 To change the switch type, change the following KLWP globals:
+
 1. `Sw1Typ`
 2. `Sw2Typ`
 3. `Sw3Typ`
