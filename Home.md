@@ -1,6 +1,6 @@
-<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230354.png"> <img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230354.png" width="256"></a>
+<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/2D%20Portrait.png"> <img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/2D%20Portrait.png" width="256"></a>
 
-<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/landscape.png"> <img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/landscape.png" width="256"></a>
+<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/2D%20Landscape.png"> <img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/2D%20Landscape.png" width="256"></a>
 ## Requirements
   - [Kustom Live Wallpaper Maker (KLWP)](https://play.google.com/store/apps/details?id=org.kustom.wallpaper)
   - [Nova Launcher](https://play.google.com/store/apps/details?id=com.teslacoilsw.launcher)
