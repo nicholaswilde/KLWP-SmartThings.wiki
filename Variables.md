@@ -7,7 +7,7 @@ Variable|Type|Description
 `Md3Txt`|text|Mode3 label
 `Md4Txt`|text|Mode4 label
 
-### Thing Labels & Values/States
+### Thing Labels,Types, & Values/States
 Variable|Type|Description
 --------|----|-----------
 `Tg1Txt`|text|Thing1 label
@@ -18,6 +18,10 @@ Variable|Type|Description
 `Tg2Val`|text|Thing2 value/state
 `Tg3Val`|text|Thing3 value/state
 `Tg4Val`|text|Thing4 value/state
+Tg1Typ|text|Thing1 type
+Tg2Typ|text|Thing2 type
+Tg3Typ|text|Thing3 type
+Tg4Typ|text|Thing4 type
 
 The labels and the attribute values/states can be retrieved in KWLP by using the broadcast formula, `$br(tasker, [variable])$`
 ## KLWP Global Variables
@@ -64,23 +68,38 @@ Variable|Type|Description
 `CtIcnCls`|text|Contact closed icon
 `CtFntOpn`|font|Contact open font
 `CtFntCls`|font|Contact closed icon
+`PrIcnPrt`|text|Presence present icon
+`PrIcnAwy`|text|Presence not present icon
+`PrFntPrt`|font|Presence present font
+`PrFntAwy`|font|Presence not present font
+`OtIcnOn`|text|Outlet on icon
+`OtIcnOff`|text|Outlet off icon
+`OtFntOn`|font|Outlet on font
+`OtFntOff`|font|Outlet off font
+`LkIcnLk`|text|Lock locked icon
+`LkIcnUlk`|text|Lock unlocked icon
+`LkFntLk`|font|Lock locked font
+`LkFntUlk`|font|Lock unlocked font
 
-### Thing Types
+### Switch Types
 Variable|Type|Description
 --------|----|-----------
-Tg1Typ|text|Thing1 type
-Tg2Typ|text|Thing2 type
-Tg3Typ|text|Thing3 type
-Tg4Typ|text|Thing4 type
+`Sw1Typ`|list|Switch1 type
+`Sw2Typ`|list|Switch2 type
+`Sw3Typ`|list|Switch3 type
+`Sw4Typ`|list|Switch4 type
 
 ### Other
 Variable|Type|Description
 --------|----|-----------
-image|image|Background image
-Main|font|Main font
-Color1|color|Background image dependent, muted
-Color2|color|Background image dependent, dark muted
-Color3|color|Background image dependent, light muted
-Color4|color|Light grey
-Color5|color|Dark grey
-a|text|Menu status. Used to determine which animations to perform and which menu items to show.
+`image`|image|Background image
+`Main`|font|Main font
+`Color1`|color|Background image dependent, muted
+`Color2`|color|Background image dependent, dark muted
+`Color3`|color|Background image dependent, light muted
+`Color4`|color|Light grey
+`Color5`|color|Dark grey
+`a`|text|Menu status. Used to determine which animations to perform and which menu items to show.
+`LOffset`|number|Mode, routine, and thing label left offset
+`Navbar`|number|Navigation bar height
+`IcnSize`|number|Size of mode, routine, and thing icons
