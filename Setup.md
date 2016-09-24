@@ -107,7 +107,7 @@ Set the `Routine` to execute. This needs to be done for all four `Routine` Taske
 ## Things
 The KLWP SmartThings Preset can execute SmartThings things.
 
-<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230411.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Screenshot_20160910-230411.png" width="256"></a>
+<a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Things.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Things.png" width="256"></a>
 
 ### Labels
 The Things labels are automatically retrieved and set by the Tasker Task, `-ST- GetThings`. 
