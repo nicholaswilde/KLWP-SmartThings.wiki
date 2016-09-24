@@ -152,6 +152,12 @@ Each Thing type state icons can be changed by changing the following KLWP global
 6. `CtIcnCls`
 7. `CtFntOpn`
 8. `CtFntCls`
+9. `OtIcnOn`
+10. `OtIcnOff`
+11. `PrIcnPrt`
+12. `PrIcnAwy`
+13. `LkIcnLk`
+14. `LkIcnUlk`
 
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Type%20Icon.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Type%20Icon.png" width="256"></a>
 
