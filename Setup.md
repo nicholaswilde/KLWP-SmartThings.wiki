@@ -142,6 +142,12 @@ Currently, there are two types of Things that you can set; Light and Contact. Ch
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Thing%20Type.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Thing%20Type.png" width="256"></a>
 
 #### Setting Type Icon
+The Thing types are automatically determined by SharpTools and Tasker by using the Tasker variable `%st_attr_name`. The `-ST- GetThings` Tasker task assigns the `%st_attr_name` to the following KLWP variables:
+1. `Tg1Typ`
+2. `Tg2Typ`
+3. `Tg3Typ`
+4. `Tg4Typ`
+
 Each Thing type state icons can be changed by changing the following KLWP global variables:
 
 1. `LtIcnOn`
@@ -160,6 +166,19 @@ Each Thing type state icons can be changed by changing the following KLWP global
 14. `LkIcnUlk`
 
 <a href="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Type%20Icon.png"><img src="https://raw.githubusercontent.com/nicholaswilde/KLWP-SmartThings/master/screenshots/Type%20Icon.png" width="256"></a>
+
+#### Switch Icon Types
+SmartThings has many different switch types including lights and outlets. The switch types can't be automatically detected by SharpTools and Tasker and so KLWP list variables are used to manually set the switch type.
+
+The two switch types are as follows:
+1. Light
+2. Outlet
+
+To change the switch type, change the following KLWP globals:
+1. `Sw1Typ`
+2. `Sw2Typ`
+3. `Sw3Typ`
+4. `Sw4Typ`
 
 ### Commands
 The `Thing` commands are executed using a `Tasker Shortcut` in KLWP. The KLWP Thing Komponents are tied to the following Tasker Tasks:
